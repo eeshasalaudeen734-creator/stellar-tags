@@ -15,6 +15,8 @@ import re
 import subprocess
 import sys
 
+import utils.transport
+import utils.session
 # Pictographic ranges: emoticons, symbols and pictographs, transport, flags,
 # supplemental symbols, misc symbols, dingbats, and the variation selector /
 # zero-width joiner that glue emoji sequences together.
